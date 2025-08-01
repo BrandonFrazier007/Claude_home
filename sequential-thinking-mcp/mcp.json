@@ -1,0 +1,60 @@
+{
+  "name": "sequential-thinking-mcp",
+  "description": "MCP server for sequential thinking and problem-solving",
+  "version": "1.0.0",
+  "author": "Your Name",
+  "license": "MIT",
+  "tools": [
+    {
+      "name": "sequential_thinking",
+      "description": "Facilitates a detailed, step-by-step thinking process for problem-solving and analysis",
+      "parameters": {
+        "thought": {
+          "type": "string",
+          "required": true,
+          "description": "The current thinking step"
+        },
+        "nextThoughtNeeded": {
+          "type": "boolean",
+          "required": true,
+          "description": "Whether another thought step is needed"
+        },
+        "thoughtNumber": {
+          "type": "integer",
+          "required": true,
+          "description": "Current thought number",
+          "minimum": 1
+        },
+        "totalThoughts": {
+          "type": "integer",
+          "required": true,
+          "description": "Estimated total thoughts needed",
+          "minimum": 1
+        },
+        "isRevision": {
+          "type": "boolean",
+          "required": false,
+          "description": "Whether this revises previous thinking"
+        },
+        "revisesThought": {
+          "type": "integer",
+          "required": false,
+          "description": "Which thought is being reconsidered",
+          "minimum": 1
+        },
+        "branchFromThought": {
+          "type": "integer",
+          "required": false,
+          "description": "Branching point thought number",
+          "minimum": 1
+        },
+        "branchId": {
+          "type": "string",
+          "required": false,
+          "description": "Branch identifier"
+        }
+      }
+    }
+  ],
+  "transport": "stdio"
+}

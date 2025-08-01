@@ -1,0 +1,4 @@
+# Ignore the special 'nul' file that causes errors on Windows
+modern-datetime-app/nul
+# Ignore the compiled application output
+/modern-datetime-app/dist/

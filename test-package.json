@@ -1,0 +1,22 @@
+{
+  "name": "enhanced-sequential-thinking-test",
+  "version": "1.0.0",
+  "description": "Comprehensive test suite for Enhanced Sequential Thinking MCP Server",
+  "type": "module",
+  "main": "test-enhanced-sequential-thinking.js",
+  "scripts": {
+    "test": "node test-enhanced-sequential-thinking.js",
+    "install-deps": "npm install @modelcontextprotocol/sdk"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "test",
+    "sequential-thinking",
+    "agent-orchestration"
+  ],
+  "author": "",
+  "license": "MIT"
+}

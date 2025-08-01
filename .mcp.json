@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "sequential-thinking-mcp": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["C:/Coding_Projects/sequential-thinking-mcp/dist/index.js"],
+      "env": {}
+    },
+    "knowledge-graph-mcp": {
+      "type": "stdio", 
+      "command": "node",
+      "args": ["C:/Coding_Projects/knowledge-graph-mcp/dist/index.js"],
+      "env": {}
+    }
+  }
+}
